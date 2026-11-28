@@ -4592,7 +4592,8 @@
 "1040519200":{"w":["1040519200","1040519200"],"v":[["Gran","rlc_gu_0_01","mortal_A","phit_1040519200",["sp_1040519200_0_s2"]],["Djeeta","rlc_gu_1_01","mortal_A","phit_1040519200",["sp_1040519200_1_s2"]]]},
 "1040030000":{"w":["1040030000","1040030000"],"v":[["Gran","csr_sw_0_01","mortal_A","phit_1040030000",["sp_1040030000_0_s2"]],["Djeeta","csr_sw_1_01","mortal_A","phit_1040030000",["sp_1040030000_1_s2"]]]},
 "1040622600":{"w":["1040622600","1040622600"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622600",["sp_1040622600_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622600",["sp_1040622600_1_s2"]]]},
-"1040030100":{"w":["1040030100","1040030100"],"v":[["Gran","csr_sw_0_01","mortal_A","phit_1040030100",["sp_1040030100_0_s2"]],["Djeeta","csr_sw_1_01","mortal_A","phit_1040030100",["sp_1040030100_1_s2"]]]}
+"1040030100":{"w":["1040030100","1040030100"],"v":[["Gran","csr_sw_0_01","mortal_A","phit_1040030100",["sp_1040030100_0_s2"]],["Djeeta","csr_sw_1_01","mortal_A","phit_1040030100",["sp_1040030100_1_s2"]]]},
+"1040622700":{"w":["1040622700","1040622700"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622700",["sp_1040622700_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622700",["sp_1040622700_1_s2"]]]}
 },
 "enemies":
 {
@@ -4696,7 +4697,7 @@
 "1200262":{"v":[["","enemy_1200262",null,"ehit_1200262",["esp_1200262_02","esp_1200262_03"]]]},
 "1200291":{"v":[["","enemy_1200291",null,"ehit_1200291",["esp_1200291_01","esp_1200291_02","esp_1200291_03"]]]},
 "1200233":{"v":[["","enemy_1200233",null,"phit_0000000000",[]]]},
-"1300253":{"v":[["","enemy_1300253",null,"ehit_1300253",["esp_1300253_01","esp_1300253_02","esp_1300253_03"]]],"ra":["raid_appear_1300253"]},
+"1300253":{"v":[["","enemy_1300253",null,"ehit_1300253",["esp_1300253_01","esp_1300253_02","esp_1300253_03"]]],"ra":["raid_appear_1300253","raid_appear_1300253_2"]},
 "1200223":{"v":[["","enemy_1200223",null,"phit_0000000000",["esp_1200223_01","esp_1200223_02","esp_1200223_03"]]]},
 "1300223":{"v":[["","enemy_1300223",null,"phit_0000000000",[]]]},
 "1300213":{"v":[["","enemy_1300213",null,"ehit_1300213",["esp_1300213_01","esp_1300213_02","esp_1300213_03"]]],"ra":["raid_appear_1300213"]},
@@ -7521,7 +7522,9 @@
 "2200943":{"v":[["","enemy_2200943",null,"phit_0000000000",[]]],"ra":["raid_appear_2200943"]},
 "2200963":{"v":[["","enemy_2200963",null,"phit_0000000000",[]]],"ra":["raid_appear_2200963"]},
 "9103573":{"v":[["","enemy_9103573",null,"ehit_9103573",["esp_9103573_01","esp_9103573_02","esp_9103573_03"]]],"ra":["raid_appear_9103573"]},
-"8105243":{"v":[["","enemy_8105243",null,"ehit_8105243",["esp_8105243_01","esp_8105243_02","esp_8105243_03"]]],"ra":["raid_appear_8105243"]}
+"8105243":{"v":[["","enemy_8105243",null,"ehit_8105243",["esp_8105243_01","esp_8105243_02","esp_8105243_03"]]],"ra":["raid_appear_8105243"]},
+"9103583":{"v":[["","enemy_9103583",null,"ehit_9103583",["esp_9103583_01","esp_9103583_02","esp_9103583_03"]]],"ra":["raid_appear_9103583"]},
+"9103613":{"v":[["","enemy_9103613",null,"phit_0000000000",["esp_9103613_04","esp_9103613_05_all","esp_9103613_06_all"]]]}
 },
 "skins":
 {
@@ -12669,7 +12672,7 @@
 "1300223":"/f monster-boss /e wind /n ninpress",
 "1300233":"/f monster-boss /x tyra /e water /n jurassic boomer",
 "1300243":"/f monster-boss /x tyra /e water /n jurassic glutton",
-"1300253":"/f monster-boss /e dark /n leo noir",
+"1300253":"/f monster-boss /e dark /n leo noir /% /n controlled beast",
 "1300263":"/f monster-boss /e fire /n wolf of the forest",
 "1300273":"/f monster-boss /e light /n unigore",
 "1300283":"/f monster-boss /e wind /n silver beast",
@@ -14201,7 +14204,7 @@
 "6205673":"/f people-boss /e wind /n elea /b erune /s female",
 "6205683":"/f people-boss /e wind /n arrogante /b human /s male",
 "6205692":"/f people-boss /e wind /n anti-capulet rebel",
-"6205703":"/f people-boss /e dark /n akihiko oribe belial",
+"6205703":"/f people-boss /e dark /n akihiko oribe",
 "6205713":"/f people-boss /e fire /n mugen /b draph /s male",
 "6205723":"/f people-boss /e fire /n mugen /b draph /s male",
 "6205733":"/f people-boss /e dark /n overzealous trouper",
@@ -20301,7 +20304,7 @@
 "3994453000":"/n luathea /b grokkle /s female /y ルアテア saho shirasu 白砂沙帆",
 "3994454000":"/n luathea /b grokkle /s female /y ルアテア saho shirasu 白砂沙帆",
 "3994455000":"/w Deo_Ortoreg_(NPC) /n deo ortoreg /b wolvir /s male /y デオ＝オルトレグ yasunori masutani 増谷康紀 2026-05-29",
-"3994456000":"/x belmervolk /n bel /b unknown /s female",
+"3994456000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
 "3994457000":"/w Meshtioro_(NPC) /n meshtioro /b levleath /s male /y メシュティオロ reiji kawashima 川島零士 2026-05-29",
 "3994458000":"/n girrum",
 "3994459000":"/x girrum /n girrum mass",
@@ -20707,7 +20710,38 @@
 "1040622600":"/w Ignition_Bandages /e fire /t melee /a ssr /n ignition bandages /y 2026-11-16",
 "1040030100":"/w Sword_of_Resolve /e water /t sabre /a ssr /n sword of resolve /y 2026-11-16",
 "3994653000":"/n demeter /! /!!",
-"8105243":"/f primal-boss /e light /n demeter"
+"8105243":"/f primal-boss /e light /n demeter",
+"3994659000":"/n nihuyvintae /b unknown ニフイヴィンテ maaya uchida 内田真礼",
+"3994660000":"/n narophirmidas /b unknown /s female /y ナロフィルミダス chiaki takahashi たかはし智秋",
+"3994661000":"/n papahlukruva /b unknown /s male /y パパルクルヴァ jun fukuyama 福山潤",
+"3994662000":"/n macutanmacar /b unknown /s female /y マクタンマカル minori suzuki 鈴木みのり",
+"3994663000":"/n zamalvoch /b unknown /s male /y ザマルヴォッチ hiroki yasumoto 安元洋貴",
+"3994665000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
+"3994666000":"/x undying icon of heroism /n collective demon /b unknown /y 群体魔族 asuna tomari 泊明日菜 /!",
+"3994667000":"/n belmervolk",
+"3994668000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
+"3994669000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
+"3994670000":"/n nihuyvintae",
+"3994671000":"/n nihuyvintae /b unknown /s male ニフイヴィンテ maaya uchida 内田真礼",
+"3994672000":"/n nihuyvintae /b unknown /s male ニフイヴィンテ maaya uchida 内田真礼",
+"3994673000":"/n nihuyvintae /b unknown /s female ニフイヴィンテ maaya uchida 内田真礼",
+"3994674000":"/n nihuyvintae /b unknown /s female ニフイヴィンテ maaya uchida 内田真礼",
+"3994675000":"/n narophirmidas /b unknown /s female /y ナロフィルミダス chiaki takahashi たかはし智秋",
+"3994676000":"/n macutanmacar /b unknown /s female /y マクタンマカル minori suzuki 鈴木みのり",
+"3994677000":"/n papahlukruva /b unknown /s male /y パパルクルヴァ jun fukuyama 福山潤",
+"3994678000":"/n papahlukruva /b unknown /s male /y パパルクルヴァ jun fukuyama 福山潤",
+"3994679000":"/n zamalvoch /b unknown /s male /y ザマルヴォッチ hiroki yasumoto 安元洋貴",
+"3994680000":"/n malmolted /% /n horde of malmolted",
+"3994681000":"/n collective demon /b unknown /y 群体魔族 asuna tomari 泊明日菜",
+"3994682000":"/n collective demon /b unknown /y 群体魔族 asuna tomari 泊明日菜",
+"3994683000":"/n black shadow",
+"3994684000":"/n black shadow",
+"3994685000":"/n black shadow",
+"3994686000":"/n gran /b human /s male /y グラン /1 /2",
+"3994687000":"/n djeeta /b human /s female /y ジータ /1 /2",
+"3994688000":"/x thug man /n befouled man /b human /s male",
+"9103583":"/f other-boss /e dark /n undying icon of heroism",
+"9103613":"/f other-boss /e dark /n undying icon of heroism"
 },
 "mypage":
 {
