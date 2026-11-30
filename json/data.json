@@ -1034,7 +1034,9 @@
 "3040684000":{"v":[["0★","npc_3040684000_01","mortal_A","phit_3040684000",["nsp_3040684000_01_s2"]],["4★","npc_3040684000_02","mortal_A","phit_3040684000_02",["nsp_3040684000_02_s2"]]],"ab":["ab_3040684000_01","ab_3040684000_02","ab_3040684000_03","ab_3040684000_04","ab_3040684000_05","ab_all_3040684000_01","ab_all_3040684000_03","ab_all_3040684000_04","ab_all_3040684000_05","ab_all_3040684000_06","ab_all_3040684000_07","ab_all_3040684000_08"]},
 "3040683000":{"v":[["0★","npc_3040683000_01","mortal_A","phit_3040683000",["nsp_3040683000_01_s2"]],["0★ B","npc_3040683000_01_f1","mortal_A","phit_3040683000_f1",["nsp_3040683000_01_f1_s2"]],["4★","npc_3040683000_02","mortal_A","phit_3040683000_02",["nsp_3040683000_02_s2"]],["4★ B","npc_3040683000_02_f1","mortal_A","phit_3040683000_02_f1",["nsp_3040683000_02_f1_s2"]]],"ab":["ab_3040683000_01","ab_3040683000_02","ab_all_3040683000_01","ab_all_3040683000_02","ab_all_3040683000_03"]},
 "3040685000":{"v":[["0★","npc_3040685000_01","mortal_A","phit_3040685000",["nsp_3040685000_01_s2"]],["4★","npc_3040685000_02","mortal_A","phit_3040685000_02",["nsp_3040685000_02_s2"]]],"ab":["ab_3040685000_02","ab_3040685000_03"]},
-"3040686000":{"v":[["0★","npc_3040686000_01","mortal_A","phit_3040686000",["nsp_3040686000_01_s2"]],["4★","npc_3040686000_02","mortal_A","phit_3040686000_02",["nsp_3040686000_02_s2"]]],"ab":["ab_3040686000_01","ab_3040686000_02","ab_3040686000_03","ab_all_3040686000_01","ab_all_3040686000_02"]}
+"3040686000":{"v":[["0★","npc_3040686000_01","mortal_A","phit_3040686000",["nsp_3040686000_01_s2"]],["4★","npc_3040686000_02","mortal_A","phit_3040686000_02",["nsp_3040686000_02_s2"]]],"ab":["ab_3040686000_01","ab_3040686000_02","ab_3040686000_03","ab_all_3040686000_01","ab_all_3040686000_02"]},
+"3040688000":{"v":[["0★","npc_3040688000_01","mortal_A","phit_3040688000",["nsp_3040688000_01_s2"]],["4★","npc_3040688000_02","mortal_A","phit_3040688000_02",["nsp_3040688000_02_s2"]]],"ab":["ab_3040688000_01","ab_all_3040688000_01","ab_all_3040688000_02","ab_all_3040688000_03","ab_all_3040688000_04"]},
+"3040687000":{"v":[["0★","npc_3040687000_01","mortal_A","phit_3040687000",["nsp_3040687000_01_s2"]],["4★","npc_3040687000_02","mortal_A","phit_3040687000",["nsp_3040687000_02_s2"]]],"ab":["ab_3040687000_02","ab_all_3040687000_01","ab_all_3040687000_03","ab_all_3040687000_04"]}
 },
 "partners":
 {
@@ -4593,7 +4595,9 @@
 "1040030000":{"w":["1040030000","1040030000"],"v":[["Gran","csr_sw_0_01","mortal_A","phit_1040030000",["sp_1040030000_0_s2"]],["Djeeta","csr_sw_1_01","mortal_A","phit_1040030000",["sp_1040030000_1_s2"]]]},
 "1040622600":{"w":["1040622600","1040622600"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622600",["sp_1040622600_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622600",["sp_1040622600_1_s2"]]]},
 "1040030100":{"w":["1040030100","1040030100"],"v":[["Gran","csr_sw_0_01","mortal_A","phit_1040030100",["sp_1040030100_0_s2"]],["Djeeta","csr_sw_1_01","mortal_A","phit_1040030100",["sp_1040030100_1_s2"]]]},
-"1040622700":{"w":["1040622700","1040622700"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622700",["sp_1040622700_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622700",["sp_1040622700_1_s2"]]]}
+"1040622700":{"w":["1040622700","1040622700"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622700",["sp_1040622700_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622700",["sp_1040622700_1_s2"]]]},
+"1040221800":{"w":["1040221800","1040221800"],"v":[["Gran","aps_sp_0_01","mortal_A","phit_1040221800",["sp_1040221800_0_s2"]],["Djeeta","aps_sp_1_01","mortal_A","phit_1040221800",["sp_1040221800_1_s2"]]]},
+"1040622800":{"w":["1040622800","1040622800"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622800",["sp_1040622800_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622800",["sp_1040622800_1_s2"]]]}
 },
 "enemies":
 {
@@ -16301,7 +16305,7 @@
 "2020033000":"/w Belle /e wind /a r /n belle /y 風鈴茸 2014-06-30",
 "2030051000":"/w Belle_Sylphid /e wind /a sr /n belle sylphid /y シルフィードベル 2014-03-10",
 "2040192000":"/w Bellringer_Angel /e light /a ssr /n bellringer angel /c collab /y ベルエンジェル 2017-02-22",
-"2040446000":"/w Belmervolk /e fire /a ssr /n belmervolk /c odious /y ベルメルヴォルク 2025-12-27",
+"2040446000":"/w Belmervolk_(Summon) /e fire /a ssr /n belmervolk /c odious /y ベルメルヴォルク 2025-12-27",
 "2030079000":"/w Black_Rabbit /e dark /a sr /n black rabbit /y ブラックラビット 2014-03-10",
 "2040380000":"/w Blessed_Wedding /e water /a ssr /n blessed wedding /y 結婚式 2020-08-29",
 "2040184000":"/w Blue_Orbit /e wind /a ssr /n blue orbit /y ブルーオービット 2016-12-31",
@@ -16474,7 +16478,7 @@
 "2030013000":"/w Machina_Soldier_MK_II /e fire /a sr /n machina soldier mk ii /y 機械兵・改 2014-03-10",
 "2040293000":"/w Macula_Marius_(Summer) /e water /a ssr /n macula marius /c summer /y マキュラ・マリウス 2018-07-31",
 "2040002000":"/w Macula_Marius_(Summon) /e water /a ssr /n macula marius /y マキュラ・マリウス 2014-03-10",
-"2040452000":"/w Macutanmacar /e wind /a ssr /n macutanmacar /c odious /y マクタンマカル 2026-02-24",
+"2040452000":"/w Macutanmacar_(Summon) /e wind /a ssr /n macutanmacar /c odious /y マクタンマカル 2026-02-24",
 "2020005000":"/w Magma_Golem /e fire /a r /n magma golem /y ラーヴァゴーレム 2014-03-10",
 "2040064000":"/w Magus_(Summon) /e light /a ssr /n magus /y マギ 2015-02-28",
 "2040310000":"/w Magus,_Triad_of_Wisdom /e light /a ssr /n magus triad of wisdom /y 三知一鎧の賢者 マギ 2019-01-31",
@@ -16505,11 +16509,11 @@
 "2030008000":"/w Myconid /e earth /a sr /n myconid /y マイコニド 2014-03-10",
 "2040212000":"/w Nacht /e dark /a ssr /n nacht /y ナハト 2017-04-30",
 "2040291000":"/w Narita /e dark /a ssr /n narita /y ナリタ 2018-06-30",
-"2040451000":"/w Narophirmidas /e earth /a ssr /n narophirmidas /c odious /y ナロフィルミダス 2026-02-24",
+"2040451000":"/w Narophirmidas_(Summon) /e earth /a ssr /n narophirmidas /c odious /y ナロフィルミダス 2026-02-24",
 "2040011000":"/w Nephthys /e wind /a ssr /n nephthys /y ネフティス 2014-04-30",
 "2040069000":"/w Neptune /e water /a ssr /n neptune /y ネプチューン 2015-05-31",
 "2040042000":"/w Nezha_(Summon) /e wind /a ssr /n nezha /y ナタク 2014-10-31",
-"2040447000":"/w Nihuyvintae /e water /a ssr /n nihuyvintae /c odious /y ニフイヴィンテ 2025-12-27",
+"2040447000":"/w Nihuyvintae_(Summon) /e water /a ssr /n nihuyvintae /c odious /y ニフイヴィンテ 2025-12-27",
 "2040290000":"/w Nobiyo /e light /a ssr /n nobiyo /y ノビヨ 2018-06-30",
 "2040439000":"/w Nobunaga,_Feitan,_Machi,_and_Uvogin /e dark /a ssr /n nobunaga feitan machi and uvogin /c collab /y ノブナガ＆フェイタン＆マチ＆ウボォーギン 2025-08-07",
 "2040424000":"/w Noire_(Summon) /e wind /a ssr /n noire /y ノワール 2023-10-31",
@@ -20211,8 +20215,8 @@
 "9102903":"/f other-boss /e light /n papahlukruva",
 "9102923":"/f other-boss /e dark /n zamalvoch",
 "3040651000":"/w Fylkis /e earth /a ssr /n fylkis /b levleath /s female /t balanced /p dagger gun /y フィルキス misaki akiyama 秋山実咲 2026-04-23",
-"2040453000":"/w Papahlukruva /e light /a ssr /n papahlukruva /c odious /y パパルクルヴァ 2026-04-23",
-"2040454000":"/w Zamalvoch /e dark /a ssr /n zamalvoch /c odious /y ザマルヴォッチ 2026-04-23",
+"2040453000":"/w Papahlukruva_(Summon) /e light /a ssr /n papahlukruva /c odious /y パパルクルヴァ 2026-04-23",
+"2040454000":"/w Zamalvoch_(Summon) /e dark /a ssr /n zamalvoch /c odious /y ザマルヴォッチ 2026-04-23",
 "1040519000":"/w Blightrifle_of_Knowledge_Verboten /e light /t gun /a ssr /n blightrifle of knowledge verboten /c odious /y 禁知の瘴銃 2026-04-23",
 "1040426200":"/w Codex_of_Sanctity_Verboten /e dark /t staff /a ssr /n codex of sanctity verboten /c odious /y 禁聖の写本 2026-04-23",
 "1040621500":"/w Machinahand_of_Knowledge_Verboten /e light /t melee /a ssr /n machinahand of knowledge verboten /c odious /y 禁知の機手 2026-04-23",
@@ -20711,12 +20715,12 @@
 "1040030100":"/w Sword_of_Resolve /e water /t sabre /a ssr /n sword of resolve /y 2026-11-16",
 "3994653000":"/n demeter /! /!!",
 "8105243":"/f primal-boss /e light /n demeter",
-"3994659000":"/n nihuyvintae /b unknown ニフイヴィンテ maaya uchida 内田真礼",
-"3994660000":"/n narophirmidas /b unknown /s female /y ナロフィルミダス chiaki takahashi たかはし智秋",
-"3994661000":"/n papahlukruva /b unknown /s male /y パパルクルヴァ jun fukuyama 福山潤",
-"3994662000":"/n macutanmacar /b unknown /s female /y マクタンマカル minori suzuki 鈴木みのり",
-"3994663000":"/n zamalvoch /b unknown /s male /y ザマルヴォッチ hiroki yasumoto 安元洋貴",
-"3994665000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
+"3994659000":"/w Nihuyvintae_(NPC) /n nihuyvintae /b unknown /y maaya uchida 2026-11-28",
+"3994660000":"/w Narophirmidas_(NPC) /n narophirmidas /b unknown /y chiaki takahashi 2026-11-28",
+"3994661000":"/w Papahlukruva_(NPC) /n papahlukruva /b unknown /y jun fukuyama 2026-11-28",
+"3994662000":"/w Macutanmacar_(NPC) /n macutanmacar /b unknown /y minori suzuki 2026-11-28",
+"3994663000":"/w Zamalvoch_(NPC) /n zamalvoch /b unknown /y hiroki yasumoto 2026-11-28",
+"3994665000":"/w Belmervolk_(NPC) /n belmervolk /b unknown /y emiri kato 2026-11-28",
 "3994666000":"/x undying icon of heroism /n collective demon /b unknown /y 群体魔族 asuna tomari 泊明日菜 /!",
 "3994667000":"/n belmervolk",
 "3994668000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
@@ -20741,7 +20745,12 @@
 "3994687000":"/n djeeta /b human /s female /y ジータ /1 /2",
 "3994688000":"/x thug man /n befouled man /b human /s male",
 "9103583":"/f other-boss /e dark /n undying icon of heroism",
-"9103613":"/f other-boss /e dark /n undying icon of heroism"
+"9103613":"/f other-boss /e dark /n undying icon of heroism",
+"3040687000":"/w Ra_(Holiday) /e wind /a ssr /n ra /c holiday /b primal /s female /t attack /p melee bow /y ラー yu sasahara 篠原侑 2026-11-30",
+"3040688000":"/w Veight_(Holiday) /e light /a ssr /n veight /c holiday /b unknown /s male /t special /p dagger staff /y ヴァイト yuki kaji 梶裕貴 2026-11-30",
+"1040221800":"/w Azoth_Spire /e light /t spear /a ssr /n azoth spire /y 2026-11-30",
+"1040622700":"/w Befouled_Gauntlet /e dark /t melee /a ssr /n befouled gauntlet /y 魔に穢された手甲 2026-11-28",
+"1040622800":"/w Ra_en_Peret /e wind /t melee /a ssr /n ra en peret /y ラー・エン・ペレト 2026-11-30"
 },
 "mypage":
 {
