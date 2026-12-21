@@ -206,7 +206,7 @@
 "3030068000":{"v":[["0★","npc_3030068000_01","mortal_A","phit_gu_0011",["nsp_3030068000_01"]],["4★","npc_3030068000_02","mortal_A","phit_gu_0011",["nsp_3030068000_02"]]],"ab":[]},
 "3030065000":{"v":[["0★","npc_3030065000_01","mortal_A","phit_3030065000",["nsp_3030065000_01"]],["0★ B","npc_3030065000_01_f1","mortal_A","phit_3030065000",["nsp_3040051000_01_f1"]],["4★","npc_3030065000_02","mortal_A","phit_3030065000",["nsp_3030065000_02"]],["4★ B","npc_3030065000_02_f1","mortal_A","phit_3030065000",["nsp_3040051000_02_f1"]],["5★","npc_3030065000_03","mortal_A","phit_3030065000",["nsp_3040051000_02"]],["5★ B","npc_3030065000_03_f1","mortal_A","phit_3030065000",["nsp_3040051000_02_f1"]]],"ab":[]},
 "3030069000":{"v":[["0★","npc_3030069000_01","mortal_A","phit_3030069000",["nsp_3030069000_01"]],["4★","npc_3030069000_02","mortal_A","phit_3030069000",["nsp_3030069000_02"]]],"ab":["ab_3030069000_01","ab_3030069000_02"]},
-"3040061000":{"v":[["0★","npc_3040061000_01","mortal_A","phit_3040061000",["nsp_3040061000_01"]],["4★","npc_3040061000_02","mortal_A","phit_3040061000",["nsp_3040061000_02"]]],"ab":["ab_all_3040061000_01"]},
+"3040061000":{"v":[["0★","npc_3040061000_01","mortal_A","phit_3040061000",["nsp_3040061000_01"]],["4★","npc_3040061000_02","mortal_A","phit_3040061000",["nsp_3040061000_02"]],["5★","npc_3040061000_03","mortal_A","phit_3040061000_03",["nsp_3040061000_03_s2"]]],"ab":["ab_3040061000_02","ab_3040061000_03","ab_3040061000_05","ab_3040061000_06","ab_all_3040061000_01","ab_all_3040061000_04"]},
 "3040062000":{"v":[["0★","npc_3040062000_01","mortal_A","phit_3040062000",["nsp_3040062000_01"]],["4★","npc_3040062000_02","mortal_A","phit_3040062000",["nsp_3040062000_02"]]],"ab":["ab_3040062000_01","ab_all_3040062000_01","ab_all_3040062000_02"]},
 "3030070000":{"v":[["0★","npc_3030070000_01","mortal_A","phit_3030070000",["nsp_3030070000_01"]],["4★","npc_3030070000_02","mortal_A","phit_3030070000",["nsp_3030070000_02"]]],"ab":["ab_3030070000_01","ab_3030070000_02"]},
 "3030072000":{"v":[["0★","npc_3030072000_01","mortal_A","phit_sw_0014",["nsp_3030072000_01"]],["4★","npc_3030072000_02","mortal_A","phit_sw_0014",["nsp_3030072000_02"]]],"ab":[]},
@@ -1036,7 +1036,9 @@
 "3040685000":{"v":[["0★","npc_3040685000_01","mortal_A","phit_3040685000",["nsp_3040685000_01_s2"]],["4★","npc_3040685000_02","mortal_A","phit_3040685000_02",["nsp_3040685000_02_s2"]]],"ab":["ab_3040685000_02","ab_3040685000_03"]},
 "3040686000":{"v":[["0★","npc_3040686000_01","mortal_A","phit_3040686000",["nsp_3040686000_01_s2"]],["4★","npc_3040686000_02","mortal_A","phit_3040686000_02",["nsp_3040686000_02_s2"]]],"ab":["ab_3040686000_01","ab_3040686000_02","ab_3040686000_03","ab_all_3040686000_01","ab_all_3040686000_02"]},
 "3040688000":{"v":[["0★","npc_3040688000_01","mortal_A","phit_3040688000",["nsp_3040688000_01_s2"]],["4★","npc_3040688000_02","mortal_A","phit_3040688000_02",["nsp_3040688000_02_s2"]]],"ab":["ab_3040688000_01","ab_all_3040688000_01","ab_all_3040688000_02","ab_all_3040688000_03","ab_all_3040688000_04"]},
-"3040687000":{"v":[["0★","npc_3040687000_01","mortal_A","phit_3040687000",["nsp_3040687000_01_s2"]],["4★","npc_3040687000_02","mortal_A","phit_3040687000",["nsp_3040687000_02_s2"]]],"ab":["ab_3040687000_02","ab_all_3040687000_01","ab_all_3040687000_03","ab_all_3040687000_04"]}
+"3040687000":{"v":[["0★","npc_3040687000_01","mortal_A","phit_3040687000",["nsp_3040687000_01_s2"]],["4★","npc_3040687000_02","mortal_A","phit_3040687000",["nsp_3040687000_02_s2"]]],"ab":["ab_3040687000_02","ab_all_3040687000_01","ab_all_3040687000_03","ab_all_3040687000_04"]},
+"3040689000":{"v":[["0★ Gran","npc_3040689000_01","mortal_A","phit_3040689000",["nsp_3040689000_01_0_s2"]],["0★ Djeeta","npc_3040689000_01","mortal_A","phit_3040689000",["nsp_3040689000_01_1_s2"]],["4★ Gran","npc_3040689000_02","mortal_A","phit_3040689000_02",["nsp_3040689000_02_0_s2"]],["4★ Djeeta","npc_3040689000_02","mortal_A","phit_3040689000_02",["nsp_3040689000_02_1_s2"]]],"ab":["ab_3040689000_01","ab_3040689000_02","ab_all_3040689000_01"]},
+"3040690000":{"v":[["0★","npc_3040690000_01","mortal_A","phit_3040690000",["nsp_3040690000_01_s2"]],["4★","npc_3040690000_02","mortal_A","phit_3040690000_02",["nsp_3040690000_02_s2"]]],"ab":["ab_3040690000_01","ab_3040690000_02","ab_3040690000_03"]}
 },
 "partners":
 {
@@ -1537,7 +1539,8 @@
 "2040459000":{"v":[["3★ A","sdw_bw_0_01","",null,["summon_2040459000_01_a_attack"]],["3★ B","sdw_bw_0_01","",null,["summon_2040459000_01_b_attack"]],["3★ C","sdw_bw_0_01","",null,["summon_2040459000_01_c_attack"]]],"s":"2040459000"},
 "2040461000":{"v":[["3★","sdw_bw_0_01","",null,["summon_2040461000_01_attack"]]],"s":"2040461000"},
 "2040462000":{"v":[["3★","sdw_bw_0_01","",null,["summon_2040462000_01_attack"]]],"s":"2040462000"},
-"2040463000":{"v":[["3★","sdw_bw_0_01","",null,["summon_2040463000_01_attack"]]],"s":"2040463000"}
+"2040463000":{"v":[["3★","sdw_bw_0_01","",null,["summon_2040463000_01_attack"]]],"s":"2040463000"},
+"2040464000":{"v":[["3★","sdw_bw_0_01","",null,["summon_2040464000_01_attack"]]],"s":"2040464000"}
 },
 "weapons":
 {
@@ -4597,7 +4600,11 @@
 "1040030100":{"w":["1040030100","1040030100"],"v":[["Gran","csr_sw_0_01","mortal_A","phit_1040030100",["sp_1040030100_0_s2"]],["Djeeta","csr_sw_1_01","mortal_A","phit_1040030100",["sp_1040030100_1_s2"]]]},
 "1040622700":{"w":["1040622700","1040622700"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622700",["sp_1040622700_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622700",["sp_1040622700_1_s2"]]]},
 "1040221800":{"w":["1040221800","1040221800"],"v":[["Gran","aps_sp_0_01","mortal_A","phit_1040221800",["sp_1040221800_0_s2"]],["Djeeta","aps_sp_1_01","mortal_A","phit_1040221800",["sp_1040221800_1_s2"]]]},
-"1040622800":{"w":["1040622800","1040622800"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622800",["sp_1040622800_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622800",["sp_1040622800_1_s2"]]]}
+"1040622800":{"w":["1040622800","1040622800"],"v":[["Gran","ogr_me_0_01","mortal_A","phit_1040622800",["sp_1040622800_0_s2"]],["Djeeta","ogr_me_1_01","mortal_A","phit_1040622800",["sp_1040622800_1_s2"]]]},
+"1040320600":{"w":["1040320600","1040320600"],"v":[["Gran","bsk_ax_0_01","mortal_A","phit_1040320600",["sp_1040320600_0_s2"]],["Djeeta","bsk_ax_1_01","mortal_A","phit_1040320600",["sp_1040320600_1_s2"]]]},
+"1040919200":{"w":["1040919200","1040919200"],"v":[["Gran","kng_kt_0_01","mortal_A","phit_1040919200",["sp_1040919200_0_s2"]],["Djeeta","kng_kt_1_01","mortal_A","phit_1040919200",["sp_1040919200_1_s2"]]]},
+"1040818900":{"w":["1040818900","1040818900"],"v":[["Gran","els_mc_0_01","mortal_A","phit_1040818900",["sp_1040818900_0_s2"]],["Djeeta","els_mc_1_01","mortal_A","phit_1040818900",["sp_1040818900_1_s2"]]]},
+"1040426600":{"w":["1040426600","1040426600"],"v":[["Gran","wrk_wa_0_01","mortal_A","phit_1040426600",["sp_1040426600_0_s2"]],["Djeeta","wrk_wa_1_01","mortal_A","phit_1040426600",["sp_1040426600_1_s2"]]]}
 },
 "enemies":
 {
@@ -7528,7 +7535,9 @@
 "9103573":{"v":[["","enemy_9103573",null,"ehit_9103573",["esp_9103573_01","esp_9103573_02","esp_9103573_03"]]],"ra":["raid_appear_9103573"]},
 "8105243":{"v":[["","enemy_8105243",null,"ehit_8105243",["esp_8105243_01","esp_8105243_02","esp_8105243_03"]]],"ra":["raid_appear_8105243"]},
 "9103583":{"v":[["","enemy_9103583",null,"ehit_9103583",["esp_9103583_01","esp_9103583_02","esp_9103583_03"]]],"ra":["raid_appear_9103583"]},
-"9103613":{"v":[["","enemy_9103613",null,"phit_0000000000",["esp_9103613_04","esp_9103613_05_all","esp_9103613_06_all"]]]}
+"9103613":{"v":[["","enemy_9103613",null,"phit_0000000000",["esp_9103613_04","esp_9103613_05_all","esp_9103613_06_all"]]]},
+"9103603":{"v":[["","enemy_9103603",null,"ehit_9103603",["esp_9103603_01","esp_9103603_02","esp_9103603_03_all","esp_9103603_04_all"]]]},
+"9103593":{"v":[["","enemy_9103593",null,"ehit_9103593",["esp_9103593_01","esp_9103593_02","esp_9103593_03","esp_9103593_04"]]],"ra":["raid_appear_9103593"]}
 },
 "skins":
 {
@@ -7782,7 +7791,8 @@
 "3710261000":{"v":[["0★","npc_3710261000_01","mortal_A","phit_3710261000",["nsp_3710261000_01_s2"]]],"ab":[]},
 "3710260000":{"v":[["0★","npc_3710260000_01","mortal_A","phit_3710260000",["nsp_3710260000_01_s2"]],["0★ B","npc_3710260000_01_f1","mortal_A","phit_3710260000_f1",["nsp_3710260000_01_f1_s2"]]],"ab":[]},
 "3710262000":{"v":[["0★","npc_3710262000_01","mortal_A","phit_3710262000",["nsp_3710262000_01_s2"]]],"ab":[]},
-"3710263000":{"v":[["0★","npc_3710263000_01","mortal_A","phit_3710263000",["nsp_3710263000_01_s2"]]],"ab":[]}
+"3710263000":{"v":[["0★","npc_3710263000_01","mortal_A","phit_3710263000",["nsp_3710263000_01_s2"]]],"ab":[]},
+"3710264000":{"v":[["0★","npc_3710264000_01","mortal_A","phit_3710264000",["nsp_3710264000_01_s2"]]],"ab":[]}
 },
 "job":
 {
@@ -8750,7 +8760,8 @@
 "event_568":[["event_568"]],
 "common_094":[["common_094"]],
 "event_574":[["event_574","event_574_a","event_574_b","event_574_c"]],
-"event_575":[["event_575","event_575_a","event_575_b","event_575_c"]]
+"event_575":[["event_575","event_575_a","event_575_b","event_575_c"]],
+"common_095":[["common_095"]]
 },
 "mypage_bg":
 {
@@ -15544,7 +15555,7 @@
 "3040304000":"/w Feather_(SSR) /e light /a ssr /n feather /b human /s male /t attack /p melee /y フェザー sōma saitō 斉藤壮馬 2020-11-16",
 "3040376000":"/w Fediel /e dark /a ssr /n fediel /c grand /b draph /s other /t special /p sabre melee /y フェディエル asami tano 田野アサミ 2021-12-31 /2",
 "3040472000":"/w Fediel_(Summer) /e water /a ssr /n fediel /c summer /b draph /s other /t special /p melee sabre /y フェディエル asami tano 田野アサミ 2023-07-31 /2",
-"3040061000":"/w Feena /e wind /a ssr /n feena /b human /s female /t attack /p bow /y フィーナ haruka tomatsu 戸松遥 2015-10-14",
+"3040061000":"/w Feena /e wind /a ssr /n feena /b human /s female /t attack /p bow spear /y フィーナ haruka tomatsu 戸松遥 2015-10-14",
 "3030035000":"/w Feena_(Event) /e wind /a sr /n feena /b human /s female /t balanced /p bow /y フィーナ haruka tomatsu 戸松遥 2014-08-31",
 "3030228000":"/w Feena_(Holiday) /e light /a sr /n feena /c holiday /b human /s female /t attack /p bow /y フィーナ haruka tomatsu 戸松遥 2017-12-15",
 "3040573000":"/w Feena_(Light) /e light /a ssr /n feena /b human /s female /t attack /p bow /y フィーナ haruka tomatsu 戸松遥 2025-01-17",
@@ -20715,13 +20726,13 @@
 "1040030100":"/w Sword_of_Resolve /e water /t sabre /a ssr /n sword of resolve /y 2026-11-16",
 "3994653000":"/n demeter /! /!!",
 "8105243":"/f primal-boss /e light /n demeter",
-"3994659000":"/w Nihuyvintae_(NPC) /n nihuyvintae /b unknown /y maaya uchida 2026-11-28",
-"3994660000":"/w Narophirmidas_(NPC) /n narophirmidas /b unknown /y chiaki takahashi 2026-11-28",
-"3994661000":"/w Papahlukruva_(NPC) /n papahlukruva /b unknown /y jun fukuyama 2026-11-28",
-"3994662000":"/w Macutanmacar_(NPC) /n macutanmacar /b unknown /y minori suzuki 2026-11-28",
-"3994663000":"/w Zamalvoch_(NPC) /n zamalvoch /b unknown /y hiroki yasumoto 2026-11-28",
-"3994665000":"/w Belmervolk_(NPC) /n belmervolk /b unknown /y emiri kato 2026-11-28",
-"3994666000":"/x undying icon of heroism /n collective demon /b unknown /y 群体魔族 asuna tomari 泊明日菜 /!",
+"3994659000":"/w Nihuyvintae_(NPC) /n nihuyvintae /b unknown /s male female /y ニフイヴィンテ maaya uchida 内田真礼 2026-11-28",
+"3994660000":"/w Narophirmidas_(NPC) /n narophirmidas /b unknown /s female /y ナロフィルミダス chiaki takahashi たかはし智秋 2026-11-28",
+"3994661000":"/w Papahlukruva_(NPC) /n papahlukruva /b unknown /s male /y パパルクルヴァ jun fukuyama 福山潤 2026-11-28",
+"3994662000":"/w Macutanmacar_(NPC) /n macutanmacar /b unknown /s female /y マクタンマカル minori suzuki 鈴木みのり 2026-11-28",
+"3994663000":"/w Zamalvoch_(NPC) /n zamalvoch /b unknown /s male /y ザマルヴォッチ hiroki yasumoto 安元洋貴 2026-11-28",
+"3994665000":"/w Belmervolk_(NPC) /n belmervolk /b unknown /s female /y ベルメルヴォルク emiri kato 加藤英美里 2026-11-28",
+"3994666000":"/x undying icon of heroism /w Collective_Demon_(NPC) /n collective demon /b unknown /s other /y 群体魔族 asuna tomari 泊明日菜 2026-11-28 /!",
 "3994667000":"/n belmervolk",
 "3994668000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
 "3994669000":"/n belmervolk /b unknown /s female /y ベルメルヴォルク emiri katō 加藤英美里",
@@ -20750,7 +20761,21 @@
 "3040688000":"/w Veight_(Holiday) /e light /a ssr /n veight /c holiday /b unknown /s male /t special /p dagger staff /y ヴァイト yuki kaji 梶裕貴 2026-11-30",
 "1040221800":"/w Azoth_Spire /e light /t spear /a ssr /n azoth spire /y 2026-11-30",
 "1040622700":"/w Befouled_Gauntlet /e dark /t melee /a ssr /n befouled gauntlet /y 魔に穢された手甲 2026-11-28",
-"1040622800":"/w Ra_en_Peret /e wind /t melee /a ssr /n ra en peret /y ラー・エン・ペレト 2026-11-30"
+"1040622800":"/w Ra_en_Peret /e wind /t melee /a ssr /n ra en peret /y ラー・エン・ペレト 2026-11-30",
+"3994697000":"/$",
+"3994698000":"/$",
+"3994699000":"/$",
+"3994785000":"/$",
+"9103593":"/$",
+"9103603":"/$",
+"3040690000":"/w Kumbhira_(Holiday) /e water /a ssr /n kumbhira /c 12generals holiday /b draph /s female /t attack /p spear axe /y クビラ yui horie 堀江由衣 2026-12-21 /1",
+"3040689000":"/w Nehan_(Holiday) /e earth /a ssr /n nehan /c holiday /b erune /s male /t special /p gun melee /y ネハン takashi kondo 近藤隆 2026-12-21",
+"2040464000":"/w Fairy_Princess_(Holiday) /e earth /a ssr /n fairy princess /c holiday /y 2026-12-21",
+"1040919200":"/w Abyssblade_of_Knowledge_Verboten /e light /t katana /a ssr /n abyssblade of knowledge verboten /c odious /y 2026-12-21",
+"1040818900":"/w Blooming_Higan /e earth /t harp /a ssr /n blooming higan /y 2026-12-21",
+"1040320600":"/w Fiendaxe_of_Knowledge_Verboten /e light /t axe /a ssr /n fiendaxe of knowledge verboten /c odious /y 2026-12-21",
+"1040426600":"/w Twelfth_Cane_of_the_Passel /e water /t staff /a ssr /n twelfth cane of the passel /y 2026-12-21",
+"3710264000":"/w Yatima /x yatima /k holy night innocence /n yatima /y 2026-12-21"
 },
 "mypage":
 {
