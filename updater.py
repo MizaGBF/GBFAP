@@ -251,7 +251,7 @@ class TaskManager():
                     # execute
                     await task.awaitable(*task.parameters)
                 except Exception as e:
-                    print(f"The following exception occurred for {self.format_task_info(task.awaitable, task.parameters)}")
+                    print(f"The following exception occured for {self.format_task_info(task.awaitable, task.parameters)}")
                     print("".join(traceback.format_exception(type(e), e, e.__traceback__)))
                 finally:
                     self.finished += 1
@@ -479,7 +479,7 @@ class Updater():
             if input("Continue anyway? (type 'y' to continue):").lower() != 'y':
                 os._exit(0)
         except Exception as e:
-            print("The following error occurred while loading data.json:")
+            print("The following error occured while loading data.json:")
             print("".join(traceback.format_exception(type(e), e, e.__traceback__)))
             print(e)
             os._exit(0)
@@ -617,7 +617,7 @@ class Updater():
                 except httpcore2.RemoteProtocolError:
                     await asyncio.sleep(0.2)
                 except Exception as e:
-                    print(f"The following exception occurred in get():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
+                    print(f"The following exception occured in get():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
                     return None
 
     # GBF HEAD request function
@@ -633,7 +633,7 @@ class Updater():
                 except httpcore2.RemoteProtocolError:
                     await asyncio.sleep(0.2)
                 except Exception as e:
-                    print(f"The following exception occurred in head():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
+                    print(f"The following exception occured in head():\nAt: {url}\n" + "".join(traceback.format_exception(type(e), e, e.__traceback__)))
                     return (False, [])
                 
 
