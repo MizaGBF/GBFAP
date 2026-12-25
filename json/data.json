@@ -20784,11 +20784,12 @@
 "1040320600":"/w Fiendaxe_of_Knowledge_Verboten /e light /t axe /a ssr /n fiendaxe of knowledge verboten /c odious /y 禁知の魔鉞 2026-12-21",
 "1040426600":"/w Twelfth_Cane_of_the_Passel /e water /t staff /a ssr /n twelfth cane of the passel /y 第十二猪行祝杖 2026-12-21",
 "3710264000":"/w Yatima /x yatima /k holy night innocence /n yatima /y 2026-12-21",
-"3994703000":"/$",
+"3994703000":"/n hundredfold offering",
 "4200592":"/f aberration-boss /e null /n hundredfold offering",
 "4200593":"/f aberration-boss /e null /n hundredfold offering",
 "4200613":"/f aberration-boss /e null /n hundredfold offering",
-"9103643":"/f other-boss /e null /n astral husk singularity proculus"
+"9103643":"/f other-boss /e null /n astral husk singularity proculus",
+"3710265000":"/w Sandira /x sandira /k little red riding horse /n sandira /y 2026-12-25"
 },
 "mypage":
 {
