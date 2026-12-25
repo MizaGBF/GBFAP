@@ -7537,7 +7537,11 @@
 "9103583":{"v":[["","enemy_9103583",null,"ehit_9103583",["esp_9103583_01","esp_9103583_02","esp_9103583_03"]]],"ra":["raid_appear_9103583"]},
 "9103613":{"v":[["","enemy_9103613",null,"phit_0000000000",["esp_9103613_04","esp_9103613_05_all","esp_9103613_06_all"]]]},
 "9103603":{"v":[["","enemy_9103603",null,"ehit_9103603",["esp_9103603_01","esp_9103603_02","esp_9103603_03_all","esp_9103603_04_all"]]]},
-"9103593":{"v":[["","enemy_9103593",null,"ehit_9103593",["esp_9103593_01","esp_9103593_02","esp_9103593_03","esp_9103593_04"]]],"ra":["raid_appear_9103593"]}
+"9103593":{"v":[["","enemy_9103593",null,"ehit_9103593",["esp_9103593_01","esp_9103593_02","esp_9103593_03","esp_9103593_04"]]],"ra":["raid_appear_9103593"]},
+"4200592":{"v":[["","enemy_4200592",null,"ehit_4200592",["esp_4200592_01","esp_4200592_02","esp_4200592_03"]]]},
+"4200613":{"v":[["","enemy_4200613",null,"ehit_4200613",["esp_4200613_01","esp_4200613_02","esp_4200613_03"]]]},
+"4200593":{"v":[["","enemy_4200593",null,"ehit_4200593",["esp_4200593_01","esp_4200593_02","esp_4200593_03"]]],"ra":["raid_appear_4200593"]},
+"9103643":{"v":[["","enemy_9103643",null,"phit_0000000000",[]]]}
 },
 "skins":
 {
@@ -7792,7 +7796,8 @@
 "3710260000":{"v":[["0★","npc_3710260000_01","mortal_A","phit_3710260000",["nsp_3710260000_01_s2"]],["0★ B","npc_3710260000_01_f1","mortal_A","phit_3710260000_f1",["nsp_3710260000_01_f1_s2"]]],"ab":[]},
 "3710262000":{"v":[["0★","npc_3710262000_01","mortal_A","phit_3710262000",["nsp_3710262000_01_s2"]]],"ab":[]},
 "3710263000":{"v":[["0★","npc_3710263000_01","mortal_A","phit_3710263000",["nsp_3710263000_01_s2"]]],"ab":[]},
-"3710264000":{"v":[["0★","npc_3710264000_01","mortal_A","phit_3710264000",["nsp_3710264000_01_s2"]]],"ab":[]}
+"3710264000":{"v":[["0★","npc_3710264000_01","mortal_A","phit_3710264000",["nsp_3710264000_01_s2"]]],"ab":[]},
+"3710265000":{"v":[["0★","npc_3710265000_01","mortal_A","phit_3710265000",["nsp_3710265000_01_s2"]]],"ab":[]}
 },
 "job":
 {
@@ -8761,7 +8766,10 @@
 "common_094":[["common_094"]],
 "event_574":[["event_574","event_574_a","event_574_b","event_574_c"]],
 "event_575":[["event_575","event_575_a","event_575_b","event_575_c"]],
-"common_095":[["common_095"]]
+"common_095":[["common_095"]],
+"event_582":[["event_582"]],
+"event_583":[["event_583"]],
+"event_584":[["event_584"]]
 },
 "mypage_bg":
 {
@@ -20771,11 +20779,16 @@
 "3040690000":"/w Kumbhira_(Holiday) /e water /a ssr /n kumbhira /c 12generals holiday /b draph /s female /t attack /p spear axe /y クビラ yui horie 堀江由衣 2026-12-21 /1",
 "3040689000":"/w Nehan_(Holiday) /e earth /a ssr /n nehan /c holiday /b erune /s male /t special /p gun melee /y ネハン takashi kondo 近藤隆 2026-12-21",
 "2040464000":"/w Fairy_Princess_(Holiday) /e earth /a ssr /n fairy princess /c holiday /y 2026-12-21",
-"1040919200":"/w Abyssblade_of_Knowledge_Verboten /e light /t katana /a ssr /n abyssblade of knowledge verboten /c odious /y 2026-12-21",
-"1040818900":"/w Blooming_Higan /e earth /t harp /a ssr /n blooming higan /y 2026-12-21",
-"1040320600":"/w Fiendaxe_of_Knowledge_Verboten /e light /t axe /a ssr /n fiendaxe of knowledge verboten /c odious /y 2026-12-21",
-"1040426600":"/w Twelfth_Cane_of_the_Passel /e water /t staff /a ssr /n twelfth cane of the passel /y 2026-12-21",
-"3710264000":"/w Yatima /x yatima /k holy night innocence /n yatima /y 2026-12-21"
+"1040919200":"/w Abyssblade_of_Knowledge_Verboten /e light /t katana /a ssr /n abyssblade of knowledge verboten /c odious /y 禁知の淵刀 2026-12-21",
+"1040818900":"/w Blooming_Higan /e earth /t harp /a ssr /n blooming higan /y ヒガン 2026-12-21",
+"1040320600":"/w Fiendaxe_of_Knowledge_Verboten /e light /t axe /a ssr /n fiendaxe of knowledge verboten /c odious /y 禁知の魔鉞 2026-12-21",
+"1040426600":"/w Twelfth_Cane_of_the_Passel /e water /t staff /a ssr /n twelfth cane of the passel /y 第十二猪行祝杖 2026-12-21",
+"3710264000":"/w Yatima /x yatima /k holy night innocence /n yatima /y 2026-12-21",
+"3994703000":"/$",
+"4200592":"/f aberration-boss /e null /n hundredfold offering",
+"4200593":"/f aberration-boss /e null /n hundredfold offering",
+"4200613":"/f aberration-boss /e null /n hundredfold offering",
+"9103643":"/f other-boss /e null /n astral husk singularity proculus"
 },
 "mypage":
 {
